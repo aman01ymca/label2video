@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Generated Media
+backend/static/videos/*
+!backend/static/videos/.gitkeep
+backend/static/audio/*
+!backend/static/audio/.gitkeep
+backend/app/assets/temp_*
+
+# OS
+.DS_Store
+Thumbs.db
